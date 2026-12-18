@@ -1,6 +1,6 @@
 # Pricewatch data
 
-Collected price data for [SPAR Produktwelt](https://www.spar.at/produktwelt/). `main` contains only this README, `catalog/` and `history/`. The website is published from `gh-pages`.
+Automated collection of price data from Austrian supermarkets. The `main` branch contains only this README file, the `catalog/` folder, and the `history/` folder. The website is published from the `gh-pages` branch.
 
 ## Layout
 
