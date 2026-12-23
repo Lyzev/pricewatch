@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "prices",
+  "source": "spar-at",
+  "storeId": "8999",
+  "sweepId": "2026-12-23T014531Z",
+  "sweepDate": "2026-12-23",
+  "status": "complete",
+  "startedAt": "2026-12-23T01:45:31Z",
+  "finishedAt": "2026-12-23T02:19:14Z",
+  "catalogSweepId": "2026-12-23T005956Z",
+  "catalogSweepDate": "2026-12-23",
+  "catalogHash": "d0019e3708fc302319d569f7d1b591fbc2fa246a8ef40ed34919df7600ed0082",
+  "products": 43699,
+  "priced": 43699,
+  "unpriced": 0,
+  "available": 0,
+  "events": 43699,
+  "requestCount": 1011,
+  "errors": []
+}
