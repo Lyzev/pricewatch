@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "catalog",
+  "source": "spar-at",
+  "sweepId": "2026-12-26T034802Z",
+  "sweepDate": "2026-12-26",
+  "startedAt": "2026-12-26T03:48:02Z",
+  "finishedAt": "2026-12-26T04:33:29Z",
+  "pages": 1363,
+  "totalHits": 43601,
+  "productsActive": 43601,
+  "added": 0,
+  "updated": 7,
+  "reactivated": 0,
+  "removed": 1,
+  "unchanged": 43594,
+  "catalogHash": "fa9790ab41dc706c29457b602fda4c640248c7a5d953b87564453ebd7902cdeb",
+  "requestCount": 1363,
+  "errors": []
+}
