@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Price history for Austrian supermarkets.">
+  <title>Pricewatch</title>
+  <link rel="stylesheet" href="style.css?v=5a522ca8">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Pricewatch</h1>
+    <p>Price history for Austrian supermarkets.</p>
+    <p id="meta" class="meta" aria-live="polite"></p>
+  </header>
+
+  <main class="layout">
+    <aside class="products" aria-label="Products">
+      <label for="search">Search products</label>
+      <input id="search" type="search" placeholder="Name or ID" autocomplete="off" spellcheck="false">
+      <label class="toggle">
+        <input id="show-inactive" type="checkbox">
+        Show inactive products
+      </label>
+      <div id="category-filter" class="category-filter" hidden>
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <ul id="product-list" class="product-list"></ul>
+    </aside>
+
+    <section id="detail" class="detail" aria-live="polite" aria-busy="false">
+      <p class="loading">Loading price history data…</p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p id="source-note"></p>
+  </footer>
+
+  <noscript>
+    <p class="noscript">This page needs JavaScript to display price data.</p>
+  </noscript>
+  <script src="app.js?v=08cea64d" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "source": "spar-at",
+  "sourceName": "SPAR Produktwelt",
+  "sourceUrl": "https://www.spar.at/produktwelt/",
+  "catalog": {
+    "sweepId": "2027-01-02T094928Z",
+    "sweepDate": "2027-01-02",
+    "finishedAt": "2027-01-02T10:34:54Z",
+    "productsActive": 43557,
+    "added": 1,
+    "removed": 0,
+    "updated": 1,
+    "catalogHash": "14844f4c8d71bda03a9952e273c28db95b81df1fcc7948eb5456b599829f5692"
+  },
+  "stores": [
+    {
+      "storeId": "8999",
+      "label": "National price",
+      "trackAvailability": false,
+      "latestSweep": {
+        "sweepId": "2027-01-02T103455Z",
+        "sweepDate": "2027-01-02",
+        "finishedAt": "2027-01-02T11:08:39Z",
+        "products": 43557,
+        "priced": 43557,
+        "unpriced": 0,
+        "available": 0,
+        "events": 43557
+      }
+    }
+  ]
+}
